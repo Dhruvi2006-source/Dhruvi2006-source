@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hi,%20I'm%20Dhruvi%20Patel&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI-Assisted%20Builder&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=C147E9&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Freelance+Web+Developer;AI-Assisted+Developer;Future+Mobile+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=C147E9&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Freelance+Web+Developer;AI-Assisted+Developer"alt="Typing SVG" />
 </a>
 
 <br/>
@@ -34,7 +34,7 @@
 const dhruvi = {
   role: "Full Stack Developer",
   focus: "Scalable web apps with clean architecture",
-  learning: ["React Native", "System Design", "AI Engineering"],
+  learning: ["System Design", "AI Engineering"],
   tools: ["React", "Node.js", "MongoDB", "AI-assisted IDEs"],
   status: "Building, shipping, and leveling up daily"
 };
@@ -51,9 +51,6 @@ Long term, I'm working toward becoming a well-rounded developer who is equally c
 ## Currently Learning
 
 ```
-🌱 Mobile App Development
-🌱 React Native
-🌱 Android Development
 🌱 Data Structures & Algorithms
 🌱 System Design
 🌱 Cloud Technologies
@@ -66,9 +63,8 @@ Long term, I'm working toward becoming a well-rounded developer who is equally c
 |---|---|---|
 | 01 | Data Structures & Algorithms | In Progress |
 | 02 | System Design Fundamentals | In Progress |
-| 03 | React Native & Android | In Progress |
-| 04 | Cloud Technologies | Exploring |
-| 05 | AI Engineering | Exploring |
+| 03 | Cloud Technologies | Exploring |
+| 04 | AI Engineering | Exploring |
 
 </div>
 
@@ -86,23 +82,19 @@ Long term, I'm working toward becoming a well-rounded developer who is equally c
 
 **Backend Development**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
 
 **Database**
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase&theme=dark" />
-
-**Mobile Development**
-
-<img src="https://skillicons.dev/icons?i=react,androidstudio&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark" />
 
 **Cloud & Deployment**
 
-<img src="https://skillicons.dev/icons?i=vercel,netlify,docker&theme=dark" />
+<img src="https://skillicons.dev/icons?i=vercel,netlify,firebase,render&theme=dark" />
 
 **Developer Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,jupyternotebook&theme=dark" />
 
 **Design Tools**
 
@@ -117,7 +109,6 @@ I actively use AI tools to speed up my development workflow while keeping full c
 | Tool | How I Use It |
 |---|---|
 | GitHub Copilot | Using for in-editor code suggestions and boilerplate |
-| Claude Code | Using for planning, debugging, and refactoring |
 | ChatGPT | Using for research, documentation, and problem breakdown |
 | Cursor | Using as an AI-native code editor |
 | Google AI Studio | Exploring for prototyping AI features |
@@ -139,8 +130,8 @@ These tools support my process, they don't replace understanding the fundamental
 | 🎯 Metric | 📊 Value |
 |:---------:|:--------:|
 | 💻 Role | **Contributor** |
-| ⭐ Current Score | **1340** |
-| 🏅 Current Global Rank | **#46** |
+| ⭐ Score | **11,278** |
+| 🏅 Global Rank | **#12** |
 | 🚀 Program | **ECSoC'26** |
 
 </div>
@@ -159,16 +150,6 @@ These tools support my process, they don't replace understanding the fundamental
 </div>
 
 <br/>
-
-### 💻 Contribution Highlights
-
-- 🚀 Active contributor in **Elite Coders Summer of Code 2026 (ECSoC'26)**
-- 🌟 Contributing to real world open source repositories
-- 🛠️ Working on feature development, bug fixes, documentation, and code reviews
-- 🤝 Collaborating with developers using Git and GitHub
-- 📈 Current Score: **1340**
-- 🏅 Current Rank: **#46**
-- 🎖️ Earned **Mission Accepted**, **Rookie**, **Beginner**, and **Hustler** contributor badges
 
 ## Featured Projects
 
@@ -245,17 +226,8 @@ A platform for discovering local events with real-time updates and notifications
 
 <br/>
 
-## Services I Offer
+##Certificates I earned:
 
-```
-🚀 Full Stack Development
-🚀 Business Websites
-🚀 SaaS Applications
-🚀 REST API Development
-🚀 Dashboard Development
-🚀 UI Development
-🚀 AI Integration
-🚀 Deployment & Hosting Setup
 ```
 
 <br/>
