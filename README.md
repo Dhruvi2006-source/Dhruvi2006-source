@@ -86,7 +86,7 @@ My workflow blends solid engineering fundamentals with modern AI-assisted develo
 
 **Cloud & Deployment**
 <br/>
-<img src="https://skillicons.dev/icons?i=vercel,netlify,render,firebase"/>
+<img src="https://skillicons.dev/icons?i=vercel,netlify,firebase"/>
 
 **Tools**
 <br/>
@@ -234,13 +234,6 @@ A platform for discovering local events with real-time updates.
 
 </div> -->
 
-
-
-
-
-
-
-
 <h2 align="center">✦ GitHub Analytics ✦</h2>
 
 <div align="center">
@@ -274,15 +267,6 @@ A platform for discovering local events with real-time updates.
 />
 
 </div>
-
-
-
-
-
-
-
-
-
 
 <br/>
 
